@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel al-Bazzal Portfolio</title>
+  <meta name="description"
+    content="Daniel al-Bazzal — Frontend Developer based in Beirut. Crafting elegant, responsive web experiences with HTML, CSS & JavaScript." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-typewriter" id="loaderTypewriter"><span id="loaderText"></span><span class="loader-cursor">|</span></div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- NAV -->
+  <header id="header">
+    <div class="wrap nav-inner">
+      <a href="#home" class="brand">
+        Daniel<b>.</b>
+      </a>
+      <nav id="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="cv-btn" href="Daniel_AlBazzal_CV.pdf" download aria-label="Download CV">
+          <i class='bx bx-download'></i><span>Download CV</span>
+        </a>
+        <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow reveal">
+          <span class="line"></span>
+          <span class="mono">Frontend Developer</span>
+        </div>
+        <h1 class="display reveal d1">
+          <span class="fill">Daniel</span>
+          <span class="stroke">al-<em>Bazzal</em></span>
+        </h1>
+        <p class="hero-role reveal d2">Building&nbsp;the&nbsp;web<span class="cursor">_</span></p>
+        <p class="hero-desc reveal d2">
+          I craft elegant, responsive interfaces with HTML, CSS &amp; JavaScript,
+          web experiences built around clarity, motion, and the people who use them.
+        </p>
+        <div class="hero-cta reveal d3">
+          <a href="#work" class="btn btn-primary">View Work <i class="bx bx-right-arrow-alt"></i></a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-socials reveal d4">
+          <a href="https://www.linkedin.com/in/daniel-bazzal-6ab3bb393/" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/03db03" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="mailto:bazzaldaniel77@gmail.com" aria-label="Email"><i class="bx bx-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal d2">
+        <span class="frame-deco tl"></span>
+        <span class="frame-deco br"></span>
+        <div class="portrait-frame" data-tilt>
+          <img src="DB.jpg" alt="Daniel al-Bazzal" />
+          <div class="portrait-tag"><span class="dot"></span><span>@DB · ONLINE</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <span class="bar"></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="mono">01 — About</span>
+        <h2 class="display">Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-photo reveal">
+          <img src="DB2.png" alt="Daniel al-Bazzal portrait" loading="lazy" />
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card reveal d1">
+            <i class="bx bx-code-alt"></i>
+            <h3>My Journey</h3>
+            <p>I'm a passionate Frontend Developer dedicated to crafting elegant and functional web experiences. With expertise in HTML, CSS, and JavaScript, I specialize in creating responsive and engaging websites that prioritize user experience.</p>
+          </div>
+          <div class="about-card reveal d2">
+            <i class="bx bx-brain"></i>
+            <h3>My Philosophy</h3>
+            <p>Continuously learning and evolving as a developer, I strive to enhance my skills and gain hands-on experience. I embrace challenges with a problem-solving mindset, seeking efficient solutions without unnecessary complexity.</p>
+          </div>
+          <div class="reveal d3">
+            <span class="mono" style="display:block;margin-bottom:14px;">Other Skills</span>
+            <div class="traits">
+              <span class="trait">Strong Communication</span>
+              <span class="trait">English Proficiency</span>
+              <span class="trait">Composure Under Pressure</span>
+              <span class="trait">Creative</span>
+              <span class="trait">Straightforward</span>
+              <span class="trait">Fast Learner</span>
+              <span class="trait">Always On Time</span>
+              <span class="trait">Video Editor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="mono">02 — Toolkit</span>
+        <h2 class="display">Tech Arsenal</h2>
+      </div>
+
+      <div class="skills-marquee reveal">
+        <div class="skills-track">
+          <div class="skill-card"><div class="glow"></div><i class="devicon-c-plain colored"></i><div class="name">C</div></div>
+          <div class="skill-card"><div class="glow"></div><i class="devicon-html5-plain colored"></i><div class="name">HTML5</div></div>
+          <div class="skill-card"><div class="glow"></div><i class="devicon-css3-plain colored"></i><div class="name">CSS3</div></div>
+          <div class="skill-card"><div class="glow"></div><i class="devicon-javascript-plain colored"></i><div class="name">JavaScript</div></div>
+          <div class="skill-card"><div class="glow"></div><i class="devicon-java-plain colored"></i><div class="name">Java</div></div>
+          <div class="skill-card"><div class="glow"></div><i class="devicon-python-plain colored"></i><div class="name">Python</div></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat reveal d1">
+          <span class="num" id="coffee">0</span>
+          <span class="label">Cups of Coffee</span>
+        </div>
+        <div class="stat reveal d2">
+          <span class="num"><em>∞</em></span>
+          <span class="label">24/7 Growing &amp; Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="mono">03 — Selected Work</span>
+        <h2 class="display">Projects</h2>
+      </div>
+
+      <div class="proj-grid">
+        <a class="proj-card featured disabled reveal" href="#home">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 00</span>
+          </div>
+          <h3>New Portfolio</h3>
+          <p>What you're seeing right now.</p>
+          <div class="proj-foot">
+            <span class="proj-link">You are here <i class="bx bx-map-pin"></i></span>
+          </div>
+        </a>
+
+        <a class="proj-card reveal d1" href="https://03db03.github.io/D.B-s-Older-Portfolio/" target="_blank">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 01</span>
+          </div>
+          <h3>Older Portfolio</h3>
+          <p>My very first portfolio, the original multi-page purple build whose content, projects and story became the blueprint for this redesigned site.</p>
+          <div class="proj-foot">
+            <span class="proj-link">Live <i class="bx bx-up-arrow-alt"></i></span>
+          </div>
+        </a>
+
+        <a class="proj-card reveal d1" href="https://03db03.github.io/D.B-s-Japanese-tour-site/" target="_blank">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 02</span>
+          </div>
+          <h3>Discover Japan</h3>
+          <p>A visually rich travel site to book hotels and explore the landmarks and hidden gems of Japan.</p>
+          <div class="proj-foot">
+            <span class="proj-link">Live <i class="bx bx-up-arrow-alt"></i></span>
+          </div>
+        </a>
+
+        <a class="proj-card reveal d2" href="https://03db03.github.io/D.B-s-Silver-Arms-Site/" target="_blank">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 03</span>
+          </div>
+          <h3>Silver Arms</h3>
+          <p>A cyberpunk-themed storefront where you can browse and buy every type of weapon imaginable.</p>
+          <div class="proj-foot">
+            <span class="proj-link">Live <i class="bx bx-up-arrow-alt"></i></span>
+          </div>
+        </a>
+
+        <a class="proj-card reveal d3" href="https://03db03.github.io/D.B-s-Random-Songs-Site/" target="_blank">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 04</span>
+          </div>
+          <h3>Random Songs</h3>
+          <p>A music site with satisfying scroll and hover interactions, where playful motion is the main attraction.</p>
+          <div class="proj-foot">
+            <span class="proj-link">Live <i class="bx bx-up-arrow-alt"></i></span>
+          </div>
+        </a>
+
+        <a class="proj-card reveal d4" href="https://03db03.github.io/D.B-s-DBz-Originals-Site/" target="_blank">
+          <div class="proj-top">
+            <div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div>
+            <span class="proj-num">// 05</span>
+          </div>
+          <h3>DBz Originals</h3>
+          <p>A minimalist, modern e-commerce concept selling original Nike sneakers with a clean product focus.</p>
+          <div class="proj-foot">
+            <span class="proj-link">Live <i class="bx bx-up-arrow-alt"></i></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="mono">04 — Contact</span>
+        <h2 class="display">Let's Talk</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <p class="contact-lead reveal">Got a project in mind, or just want to say hi? <b>I'm one message away.</b></p>
+          <div class="contact-list">
+            <a class="contact-row reveal d1" href="mailto:bazzaldaniel77@gmail.com">
+              <i class="bx bx-envelope"></i>
+              <div class="meta"><small>Email</small><span>bazzaldaniel77@gmail.com</span></div>
+            </a>
+            <a class="contact-row reveal d2" href="https://www.linkedin.com/in/daniel-bazzal-6ab3bb393/" target="_blank">
+              <i class="bx bxl-linkedin"></i>
+              <div class="meta"><small>LinkedIn</small><span>daniel-bazzal</span></div>
+            </a>
+            <div class="contact-row reveal d3">
+              <i class="bx bx-map"></i>
+              <div class="meta"><small>Location</small><span>Beirut, Lebanon</span></div>
+            </div>
+          </div>
+        </div>
+
+        <form id="contactForm" class="reveal d1" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" />
+              <span class="err" id="nameErr"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" />
+              <span class="err" id="emailErr"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+            <span class="err" id="subjectErr"></span>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about it..."></textarea>
+            <span class="err" id="messageErr"></span>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+            <span class="btn-text">Send Message</span> <i class="bx bx-send"></i>
+          </button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap foot-inner">
+      <div class="foot-brand">
+        Daniel al-Bazzal
+      </div>
+      <p>© <span id="yr"></span> — Designed &amp; Built with intent.</p>
+      <a href="#home" class="to-top">Back to top <i class="bx bx-up-arrow-alt"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
